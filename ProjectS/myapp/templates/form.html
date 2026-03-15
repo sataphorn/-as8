@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}เข้าร่วมกิลด์{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5 text-center mb-4">
+            <h2 class="game-font text-info">GUILD RECRUITMENT</h2>
+            <p class="text-muted small">กรอกข้อมูลเพื่อร่วมเป็นส่วนหนึ่งของทีมเรา</p>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-6 border border-info p-4 rounded shadow" style="background: #16191f;">
+            <form>
+                <div class="mb-3">
+                    <label class="game-font" style="font-size: 0.6rem;">CHARACTER NAME</label>
+                    <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="ระบุชื่อในเกม">
+                </div>
+                <div class="mb-3">
+                    <label class="game-font" style="font-size: 0.6rem;">ROLE</label>
+                    <select class="form-select bg-dark text-white border-secondary">
+                        <option>Attacker (Frontend)</option>
+                        <option>Tanker (Backend)</option>
+                        <option>Support (Designer)</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="game-font" style="font-size: 0.6rem;">WHY JOIN US?</label>
+                    <textarea class="form-control bg-dark text-white border-secondary" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-outline-info w-100 game-font">SUBMIT APPLICATION</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

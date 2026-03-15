@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %} SATAPHORN PINSAIHEAM 68063450 </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Kanit:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            background-color: #0b0e14; 
+            color: #ffffff; 
+            font-family: 'Kanit', sans-serif;
+        }
+        .navbar { background: rgba(0, 0, 0, 0.9) !important; border-bottom: 2px solid #0d6efd; }
+        .nav-link { font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+        .nav-link:hover { color: #0dcaf0 !important; }
+        .game-font { font-family: 'Press Start 2P', cursive; font-size: 0.8rem; }
+        .footer { border-top: 1px solid #333; color: #666; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand game-font text-info" href="/">SATAPHORN PINSAIHEAM 68063450</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link" href="/about">Games Info</a>
+                <a class="nav-link" href="/form">Join Guild</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer text-center py-4 mt-5">
+        <p class="mb-0 game-font" style="font-size: 0.6rem;">© 2026 Level Up

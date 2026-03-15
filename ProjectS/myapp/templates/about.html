@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}เกี่ยวกับเรา{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6 text-center">
+            <div class="p-4 border border-warning rounded-circle d-inline-block shadow-lg">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=300&h=300&fit=crop" class="rounded-circle" style="width: 250px; height: 250px; object-fit: cover;">
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h2 class="game-font text-warning mt-4">PLAYER STATS</h2>
+            <hr class="border-warning">
+            <div class="mb-4">
+                <p class="mb-1 text-info">CREATIVITY (พลังความคิดสร้างสรรค์)</p>
+                <div class="progress bg-dark" style="height: 10px;">
+                    <div class="progress-bar bg-info" style="width: 95%;"></div>
+                </div>
+            </div>
+            <div class="mb-4">
+                <p class="mb-1 text-danger">CODING SPEED (ความเร็วในการเขียนโค้ด)</p>
+                <div class="progress bg-dark" style="height: 10px;">
+                    <div class="progress-bar bg-danger" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="mb-4">
+                <p class="mb-1 text-success">TEAMWORK (การทำงานเป็นทีม)</p>
+                <div class="progress bg-dark" style="height: 10px;">
+                    <div class="progress-bar bg-success" style="width: 100%;"></div>
+                </div>
+            </div>
+            <p class="text-muted mt-3">พวกเราทีม ICT12367 มุ่งมั่นสร้างสรรค์ประสบการณ์การเล่นเกมที่ยอดเยี่ยมที่สุดผ่านเทคโนโลยีสมัยใหม่</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

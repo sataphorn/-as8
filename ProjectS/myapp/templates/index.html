@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}หน้าแรก{% endblock %}
+
+{% block content %}
+<style>
+    .game-hero {
+        background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1470&auto=format&fit=crop');
+        background-size: cover; background-position: center; height: 60vh;
+        display: flex; align-items: center;
+    }
+    .game-card { 
+        background: #1a1d24; border: 1px solid #333; transition: transform 0.3s;
+    }
+    .game-card:hover { transform: scale(1.05); border-color: #0dcaf0; }
+</style>
+
+<div class="game-hero">
+    <div class="container">
+        <h1 class="display-1 fw-bold text-info">READY PLAYER ONE?</h1>
+        <p class="lead text-light mb-4">ยินดีต้อนรับสู่โลกของSATAPHORN</p>
+        <button class="btn btn-info btn-lg fw-bold px-5 rounded-pill shadow-lg">PLAY NOW</button>
+    </div>
+</div>
+
+<div class="container my-5">
+    <h2 class="game-font text-warning mb-4">POPULAR GAMES</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card game-card h-100 p-2">
+                <img src="https://images.unsplash.com/photo-1550745671-331575829671?q=80&w=300&h=200&fit=crop" class="card-img-top rounded">
+                <div class="card-body">
+                    <h5 class="card-title text-info">Cyber Kapii 2077</h5>
+                    <p class="card-text text-muted small">เกมแนว Action RPG ที่จะพาคุณไปผจญภัยในโลกอนาคต</p>
+                    <span class="badge bg-danger">HOT</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card game-card h-100 p-2">
+                <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?q=80&w=300&h=200&fit=crop" class="card-img-top rounded">
+                <div class="card-body">
+                    <h5 class="card-title text-info">ICT Battle Royale</h5>
+                    <p class="card-text text-muted small">เอาชีวิตรอดในเกาะร้างด้วยทักษะการเขียนโค้ด!</p>
+                    <span class="badge bg-primary">NEW</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card game-card h-100 p-2">
+                <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?q=80&w=300&h=200&fit=crop" class="card-img-top rounded">
+                <div class="card-body">
+                    <h5 class="card-title text-info">The Legend of SPU</h5>
+                    <p class="card-text text-muted small">ไขปริศนาสุดลึกลับในมหาวิทยาลัยสุดล้ำ</p>
+                    <span class="badge bg-success">FREE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
